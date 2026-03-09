@@ -1,0 +1,44 @@
+# Model checkpoints (1.7GB+)
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+venv/
+.venv/
+
+# Data caches
+data_cache/
+
+# Backtest output CSVs
+*.csv
+
+# TensorBoard runs
+runs/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code metadata
+.claude/
+
+# Windows artifacts
+nul
+Thumbs.db
+Desktop.ini
+
+# OS
+.DS_Store
